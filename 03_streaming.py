@@ -10,7 +10,7 @@ def main():
     print("=== Module 3: Streaming Response ===\n")
 
     check_model_exists()
-    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048, verbose=False)
+    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048*2*2*2*2, verbose=False)
 
     # # Non-streaming (blocking)
     # print("1. Non-streaming (wait for full response)")

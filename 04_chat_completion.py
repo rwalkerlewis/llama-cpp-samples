@@ -10,7 +10,7 @@ def main():
     print("=== Module 4: Chat Completion ===\n")
 
     check_model_exists()
-    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048, verbose=False)
+    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048*8, verbose=False)
 
     # Interactive conversation loop with history
     print("\n" + "="*60)

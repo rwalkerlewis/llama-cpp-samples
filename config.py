@@ -11,6 +11,7 @@ from pathlib import Path
 # Recommended: qwen2.5-3b-instruct-q2_k.gguf
 # Download from: https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/main/qwen2.5-3b-instruct-q2_k.gguf?download=true
 MODEL_PATH = Path("models/qwen2.5-3b-instruct-q2_k.gguf")
+# MODEL_PATH = Path("models/qwen3_8b.gguf")
 
 # Context window size (number of tokens the model can process)
 # Larger = more context but more memory usage

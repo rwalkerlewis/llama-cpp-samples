@@ -125,7 +125,7 @@ def main():
     print("=== Module 6: Tool Calling ===\n")
 
     check_model_exists()
-    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048, verbose=False)
+    llm = Llama(model_path=str(MODEL_PATH), n_ctx=2048*16, verbose=False)
 
     # Example 1: Simple tool call
     print("1. Calculator tool\n")
