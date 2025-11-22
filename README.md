@@ -160,6 +160,32 @@ python 07_batch_processing.py
 
 ---
 
+### Module 8: Document Q&A with Docling (Hackathon Project)
+**File**: [`08_hackathon.py`](08_hackathon.py)
+**Run it**:
+```bash
+python 08_hackathon.py
+```
+
+**Key Takeaway**: Build a document Q&A system using docling for document parsing and llama.cpp for inference. Load documents from directories and ask questions about their contents.
+
+**Features**:
+- Parse PDF, DOCX, TXT, MD, HTML, and PPTX files
+- Load documents from any directory
+- Ask questions and get AI-powered answers based on document content
+- Interactive command-line interface
+- RAG-like approach for context-aware responses
+
+**Example Usage**:
+```
+load sample_documents
+ask What is Python used for?
+ask Explain machine learning types
+list
+```
+
+---
+
 
 ## 🔧 Troubleshooting
 

@@ -1,1 +1,2 @@
 llama-cpp-python>=0.2.0
+docling>=1.0.0
