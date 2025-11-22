@@ -13,6 +13,7 @@ This workshop teaches you how to run and interact with LLMs locally on your mach
 - Fine-tune generation parameters
 - Implement tool calling / tool use
 - Process batches efficiently
+- Measure and visualize response uncertainty
 
 **Tech Stack**: Python 3.8+, llama-cpp-python
 
@@ -157,6 +158,17 @@ python 07_batch_processing.py
 ```
 
 **Key Takeaway**: Efficiently process large datasets with batch operations.
+
+---
+
+### Module 8: Uncertainty Estimation
+**File**: [`08_uncertainty_estimation.py`](08_uncertainty_estimation.py)
+**Run it**:
+```bash
+python 08_uncertainty_estimation.py
+```
+
+**Key Takeaway**: Measure and visualize uncertainty in LLM responses using token probabilities, entropy, and sampling consistency.
 
 ---
 
